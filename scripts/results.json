@@ -1,0 +1,332 @@
+{
+  "react-datepicker 9.1.0": {
+    "label": "react-datepicker 9.1.0",
+    "react_datepicker_version": "9.1.0",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "chrome": "158.0.8127.107",
+    "generated_at": "2026-12-12 16:55",
+    "pass": true,
+    "variants": {
+      "before": {
+        "title": "Before: no fixedHeight",
+        "steps": [
+          {
+            "click": 0,
+            "month": "December 2026",
+            "weeks": 5,
+            "placement": "top-start",
+            "arrow_top": 417,
+            "moved_px": 0.0,
+            "prev_spot_on_arrow": null,
+            "at_prev_spot": null
+          },
+          {
+            "click": 1,
+            "month": "January 2027",
+            "weeks": 6,
+            "placement": "top-start",
+            "arrow_top": 385,
+            "moved_px": -32,
+            "prev_spot_on_arrow": false,
+            "at_prev_spot": "calendar header"
+          },
+          {
+            "click": 2,
+            "month": "February 2027",
+            "weeks": 5,
+            "placement": "top-start",
+            "arrow_top": 417,
+            "moved_px": 0,
+            "prev_spot_on_arrow": false,
+            "at_prev_spot": "outside the calendar (div.page)"
+          },
+          {
+            "click": 3,
+            "month": "March 2027",
+            "weeks": 5,
+            "placement": "top-start",
+            "arrow_top": 417,
+            "moved_px": 0,
+            "prev_spot_on_arrow": true,
+            "at_prev_spot": "next-month arrow"
+          },
+          {
+            "click": 4,
+            "month": "April 2027",
+            "weeks": 5,
+            "placement": "top-start",
+            "arrow_top": 417,
+            "moved_px": 0,
+            "prev_spot_on_arrow": true,
+            "at_prev_spot": "next-month arrow"
+          },
+          {
+            "click": 5,
+            "month": "May 2027",
+            "weeks": 6,
+            "placement": "top-start",
+            "arrow_top": 385,
+            "moved_px": -32,
+            "prev_spot_on_arrow": false,
+            "at_prev_spot": "calendar header"
+          },
+          {
+            "click": 6,
+            "month": "June 2027",
+            "weeks": 5,
+            "placement": "top-start",
+            "arrow_top": 417,
+            "moved_px": 0,
+            "prev_spot_on_arrow": false,
+            "at_prev_spot": "outside the calendar (div.page)"
+          }
+        ],
+        "max_abs_moved_px": 32
+      },
+      "after": {
+        "title": "After: fixedHeight",
+        "steps": [
+          {
+            "click": 0,
+            "month": "December 2026",
+            "weeks": 6,
+            "placement": "top-start",
+            "arrow_top": 385,
+            "moved_px": 0.0,
+            "prev_spot_on_arrow": null,
+            "at_prev_spot": null
+          },
+          {
+            "click": 1,
+            "month": "January 2027",
+            "weeks": 6,
+            "placement": "top-start",
+            "arrow_top": 385,
+            "moved_px": 0,
+            "prev_spot_on_arrow": true,
+            "at_prev_spot": "next-month arrow"
+          },
+          {
+            "click": 2,
+            "month": "February 2027",
+            "weeks": 6,
+            "placement": "top-start",
+            "arrow_top": 385,
+            "moved_px": 0,
+            "prev_spot_on_arrow": true,
+            "at_prev_spot": "next-month arrow"
+          },
+          {
+            "click": 3,
+            "month": "March 2027",
+            "weeks": 6,
+            "placement": "top-start",
+            "arrow_top": 385,
+            "moved_px": 0,
+            "prev_spot_on_arrow": true,
+            "at_prev_spot": "next-month arrow"
+          },
+          {
+            "click": 4,
+            "month": "April 2027",
+            "weeks": 6,
+            "placement": "top-start",
+            "arrow_top": 385,
+            "moved_px": 0,
+            "prev_spot_on_arrow": true,
+            "at_prev_spot": "next-month arrow"
+          },
+          {
+            "click": 5,
+            "month": "May 2027",
+            "weeks": 6,
+            "placement": "top-start",
+            "arrow_top": 385,
+            "moved_px": 0,
+            "prev_spot_on_arrow": true,
+            "at_prev_spot": "next-month arrow"
+          },
+          {
+            "click": 6,
+            "month": "June 2027",
+            "weeks": 6,
+            "placement": "top-start",
+            "arrow_top": 385,
+            "moved_px": 0,
+            "prev_spot_on_arrow": true,
+            "at_prev_spot": "next-month arrow"
+          }
+        ],
+        "max_abs_moved_px": 0.0
+      }
+    }
+  },
+  "react-datepicker 4.25.0": {
+    "label": "react-datepicker 4.25.0",
+    "react_datepicker_version": "4.25.0",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "chrome": "158.0.8127.107",
+    "generated_at": "2026-12-12 16:52",
+    "pass": true,
+    "variants": {
+      "before": {
+        "title": "Before: no fixedHeight",
+        "steps": [
+          {
+            "click": 0,
+            "month": "December 2026",
+            "weeks": 5,
+            "placement": "top-start",
+            "arrow_top": 428.3,
+            "moved_px": 0.0,
+            "prev_spot_on_arrow": null,
+            "at_prev_spot": null
+          },
+          {
+            "click": 1,
+            "month": "January 2027",
+            "weeks": 6,
+            "placement": "top-start",
+            "arrow_top": 395.8,
+            "moved_px": -32.5,
+            "prev_spot_on_arrow": false,
+            "at_prev_spot": "weekday label \"Sa\""
+          },
+          {
+            "click": 2,
+            "month": "February 2027",
+            "weeks": 5,
+            "placement": "top-start",
+            "arrow_top": 428.3,
+            "moved_px": 0.0,
+            "prev_spot_on_arrow": false,
+            "at_prev_spot": "outside the calendar (div.page)"
+          },
+          {
+            "click": 3,
+            "month": "March 2027",
+            "weeks": 5,
+            "placement": "top-start",
+            "arrow_top": 428.3,
+            "moved_px": 0.0,
+            "prev_spot_on_arrow": true,
+            "at_prev_spot": "next-month arrow"
+          },
+          {
+            "click": 4,
+            "month": "April 2027",
+            "weeks": 5,
+            "placement": "top-start",
+            "arrow_top": 428.3,
+            "moved_px": 0.0,
+            "prev_spot_on_arrow": true,
+            "at_prev_spot": "next-month arrow"
+          },
+          {
+            "click": 5,
+            "month": "May 2027",
+            "weeks": 6,
+            "placement": "top-start",
+            "arrow_top": 395.8,
+            "moved_px": -32.5,
+            "prev_spot_on_arrow": false,
+            "at_prev_spot": "weekday label \"Sa\""
+          },
+          {
+            "click": 6,
+            "month": "June 2027",
+            "weeks": 5,
+            "placement": "top-start",
+            "arrow_top": 428.3,
+            "moved_px": 0.0,
+            "prev_spot_on_arrow": false,
+            "at_prev_spot": "outside the calendar (div.page)"
+          }
+        ],
+        "max_abs_moved_px": 32.5
+      },
+      "after": {
+        "title": "After: fixedHeight",
+        "steps": [
+          {
+            "click": 0,
+            "month": "December 2026",
+            "weeks": 6,
+            "placement": "top-start",
+            "arrow_top": 395.8,
+            "moved_px": 0.0,
+            "prev_spot_on_arrow": null,
+            "at_prev_spot": null
+          },
+          {
+            "click": 1,
+            "month": "January 2027",
+            "weeks": 6,
+            "placement": "top-start",
+            "arrow_top": 395.8,
+            "moved_px": 0.0,
+            "prev_spot_on_arrow": true,
+            "at_prev_spot": "next-month arrow"
+          },
+          {
+            "click": 2,
+            "month": "February 2027",
+            "weeks": 6,
+            "placement": "top-start",
+            "arrow_top": 395.8,
+            "moved_px": 0.0,
+            "prev_spot_on_arrow": true,
+            "at_prev_spot": "next-month arrow"
+          },
+          {
+            "click": 3,
+            "month": "March 2027",
+            "weeks": 6,
+            "placement": "top-start",
+            "arrow_top": 395.8,
+            "moved_px": 0.0,
+            "prev_spot_on_arrow": true,
+            "at_prev_spot": "next-month arrow"
+          },
+          {
+            "click": 4,
+            "month": "April 2027",
+            "weeks": 6,
+            "placement": "top-start",
+            "arrow_top": 395.8,
+            "moved_px": 0.0,
+            "prev_spot_on_arrow": true,
+            "at_prev_spot": "next-month arrow"
+          },
+          {
+            "click": 5,
+            "month": "May 2027",
+            "weeks": 6,
+            "placement": "top-start",
+            "arrow_top": 395.8,
+            "moved_px": 0.0,
+            "prev_spot_on_arrow": true,
+            "at_prev_spot": "next-month arrow"
+          },
+          {
+            "click": 6,
+            "month": "June 2027",
+            "weeks": 6,
+            "placement": "top-start",
+            "arrow_top": 395.8,
+            "moved_px": 0.0,
+            "prev_spot_on_arrow": true,
+            "at_prev_spot": "next-month arrow"
+          }
+        ],
+        "max_abs_moved_px": 0.0
+      }
+    }
+  }
+}
